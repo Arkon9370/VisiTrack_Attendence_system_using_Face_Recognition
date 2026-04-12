@@ -1,4 +1,4 @@
-# VisiTrack 🎯
+# VisiTrack
 
 > **Intelligent Face-Recognition Attendance System**
 > Browser-based · Real-time · Privacy-first · Indian-face optimised
