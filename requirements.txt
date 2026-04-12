@@ -1,0 +1,16 @@
+# VisiTrack — Python dependencies
+# Install with:  pip install -r requirements.txt
+
+# ── Core ML / Vision ──────────────────────────────────────────────────────
+torch>=2.1.0
+torchvision>=0.16.0
+facenet-pytorch>=2.5.3      # MTCNN + InceptionResnetV1
+Pillow>=10.0.0
+numpy>=1.24.0
+tqdm>=4.66.0
+
+# ── Web UI ────────────────────────────────────────────────────────────────
+gradio>=4.20.0
+
+# ── Utilities ─────────────────────────────────────────────────────────────
+opencv-python-headless>=4.8.0   # Optional: used only if you extend with video stream

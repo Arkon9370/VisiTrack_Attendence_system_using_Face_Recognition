@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Data (do not commit user data to version control)
+data/registered_users/
+data/embeddings/
+data/attendance_logs/
+data/users.json
+data/facenet_finetuned.pth
+
+# Jupyter (legacy — no notebooks in this project)
+*.ipynb
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
